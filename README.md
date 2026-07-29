@@ -2,7 +2,7 @@
 
 AI Engineering student and Unity developer working where game systems meet applied AI. I build autonomous agent architectures, memory systems, and the gameplay frameworks underneath them — and ship them.
 
-- Currently: Junior Game Developer at Skyfect — Unity narrative tooling for a horror title
+- Experiences: Game Developer at Skyfect — Unity narrative tooling for a horror title
 - Studying: AI Engineering, Adana Alparslan Türkeş University (2nd year)
 - Founder & president, University DnD & Board Games Club
 - Open to part-time / remote roles · English (fluent), Turkish (native)
